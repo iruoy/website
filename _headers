@@ -7,4 +7,4 @@
 
 /ischgl/tv/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; media-src 'self' *.huberwebmedia.at; connect-src 'self' *.huberwebmedia.at; worker-src 'self' blob:
+  Content-Security-Policy: default-src 'self'; media-src 'self' blob: *.huberwebmedia.at; connect-src 'self' *.huberwebmedia.at; worker-src 'self' blob:
