@@ -33,14 +33,6 @@ a[rel="me"] {
     display: none;
 }
 
-@media (prefers-color-scheme: light) {
-  a {
-    color: black;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-    a {
-        color: white;
-    }
+a {
+    color: inherit;
 }
