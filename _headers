@@ -1,11 +1,11 @@
 /*
-  Content-Security-Policy: default-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'
   Referrer-Policy: no-referrer
 
 /ischgl/
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; media-src 'self' r2.iruoy.com; frame-src 'self' www.meteoblue.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src r2.iruoy.com; frame-src www.meteoblue.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'
 
 /ischgl/tv/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; media-src 'self' blob: *.huberwebmedia.at; connect-src 'self' *.huberwebmedia.at; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'; trusted-types default
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob: *.huberwebmedia.at; connect-src *.huberwebmedia.at; worker-src blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'; trusted-types default
