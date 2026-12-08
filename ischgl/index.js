@@ -15,7 +15,7 @@ for (const item of items) {
 
   item.children[0].innerHTML += ' <small><em>(' + formatter.format(days, 'day') + ')</em></small>';
 
-  item.addEventListener('toggle', function(event) {
+  item.addEventListener('toggle', function() {
     if (item.open) {
       const video = item.querySelector('video');
       video.setAttribute('preload','metadata');
