@@ -19,7 +19,7 @@ p {
 }
 
 a[rel="me"] {
-    display: none;;
+    display: none;
 }
 
 video {
@@ -39,6 +39,7 @@ video {
 }
 
 .meteoblue {
+    /* Match the widget document's (light) scheme, or browsers paint an opaque backdrop behind it in dark mode. */
     color-scheme: light;
     width: 378px;
     height: 349px;
