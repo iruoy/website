@@ -1,6 +1,7 @@
 /*
   Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'
   Referrer-Policy: no-referrer
+  Cross-Origin-Opener-Policy: same-origin
 
 /ischgl/
   ! Content-Security-Policy
