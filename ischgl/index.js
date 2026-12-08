@@ -14,7 +14,9 @@ for (const item of items) {
   const day = Date.UTC(match[1], match[2] - 1, match[3]);
   const days = Math.round((day - today) / 86400000); // 1 day in ms (24 * 60 * 60 * 1000)
 
-  summary.insertAdjacentHTML('beforeend', ' <small><em>(' + formatter.format(days, 'day') + ')</em></small>');
+  const small = document.createElement('small');
+  small.appendChild(document.createElement('em')).textContent = '(' + formatter.format(days, 'day') + ')';
+  summary.append(' ', small);
 
   item.addEventListener('toggle', function() {
     item.querySelector('video').setAttribute('preload', 'metadata');

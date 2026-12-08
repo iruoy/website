@@ -1,3 +1,18 @@
+// Trusted Types is enforced on this page (see _headers). The default policy
+// lets through only our own copy of hls.js and the blob: worker it spawns.
+if (window.trustedTypes) {
+    trustedTypes.createPolicy("default", {
+        createScriptURL(url) {
+            const parsed = new URL(url, location.href);
+            if (parsed.href === new URL("/ischgl/tv/hls.light.min.js", location.href).href
+                || (parsed.protocol === "blob:" && parsed.origin === location.origin)) {
+                return url;
+            }
+            return null;
+        },
+    });
+}
+
 const video = document.getElementById("video");
 const src = video.dataset.src;
 
