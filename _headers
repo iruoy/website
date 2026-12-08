@@ -1,10 +1,12 @@
 /*
-  Content-Security-Policy: default-src 'self'
+  Content-Security-Policy: default-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  Referrer-Policy: no-referrer
 
 /ischgl/
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; media-src 'self' r2.iruoy.com; frame-src 'self' www.meteoblue.com
+  Content-Security-Policy: default-src 'self'; media-src 'self' r2.iruoy.com; frame-src 'self' www.meteoblue.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
 /ischgl/tv/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; media-src 'self' blob: *.huberwebmedia.at; connect-src 'self' *.huberwebmedia.at; worker-src 'self' blob:
+  Content-Security-Policy: default-src 'self'; media-src 'self' blob: *.huberwebmedia.at; connect-src 'self' *.huberwebmedia.at; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
